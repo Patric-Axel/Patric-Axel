@@ -8,7 +8,6 @@ Backend developer focused on **Java, Spring Boot, REST APIs and MySQL**.
 
 </div>
 
----
 
 ## About Me
 
@@ -16,7 +15,7 @@ I'm a Junior Backend Developer focused on building **REST APIs and backend appli
 
 I also have knowledge of **systems analysis, requirements analysis, layered architecture and relational database design**.
 
----
+
 
 ## Tech Stack
 
@@ -44,12 +43,11 @@ I also have knowledge of **systems analysis, requirements analysis, layered arch
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" width="50" height="50" alt="IntelliJ IDEA" title="IntelliJ IDEA"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="50" height="50" alt="Visual Studio Code" title="Visual Studio Code"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="50" height="50" alt="Git" title="Git"/>&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="50" height="50" alt="GitHub" title="GitHub"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="50" height="50" alt="Postman" title="Postman"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" width="50" height="50" alt="Swagger" title="Swagger"/>
 </p>
 
-**IntelliJ IDEA • VS Code • Git • GitHub • Postman • Swagger**
+**IntelliJ IDEA • VS Code • Git • Postman • Swagger**
 
 ### Additional Technologies
 
@@ -65,13 +63,13 @@ I also have knowledge of **systems analysis, requirements analysis, layered arch
 
 **Kotlin • Android • HTML • CSS • JavaScript • Angular • Node.js**
 
----
+
 
 ## Backend & Systems Knowledge
 
 `OOP` • `Layered Architecture` • `MVC` • `Dependency Injection` • `REST API Design` • `Database Design` • `Systems Analysis` • `Requirements Analysis`
 
----
+
 
 ## Featured Project
 
@@ -87,7 +85,7 @@ Attendance management system with **Spring Boot REST API** and **Android/Kotlin*
 [**Backend API →**](https://github.com/Patric-Axel/Backend-de-MyAttendanceApp)  
 [**Android App →**](https://github.com/Patric-Axel/MyAttendanceApp)
 
----
+
 
 ## Contact
 
@@ -101,7 +99,7 @@ Attendance management system with **Spring Boot REST API** and **Android/Kotlin*
   </a>
 </p>
 
----
+
 
 <div align="center">
 
